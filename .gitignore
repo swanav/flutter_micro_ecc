@@ -3,6 +3,7 @@
 
 .packages
 .pub/
+.idea/
 
 build/
 
@@ -12,3 +13,4 @@ doc/api/**
 
 windows
 linux
+/example/android/.kotlin
